@@ -1,0 +1,16 @@
+1.  Find the Total Sales by region
+2.  Find the Total sales by city
+3.  Find the Total sales by state or province
+4.  Find the total profit by region
+5.  Find the total profit by city
+6.  Find the total profit by state or province
+7.  Find out the total sales by customer
+8.  Find out Which customer segment is more profitable
+9.  Find out the total number of orders by order priority
+10. Find out the total number of orders by ship mode
+11. Find out the total sales by product category
+12. Find out the total sales by product Sub-Category
+13. Find out the total profit by product category
+14. Find out the Total profit by product subcategory
+15. Find the total sales by order date
+16. Find the total profit by order date

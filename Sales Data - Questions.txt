@@ -1,0 +1,10 @@
+1.  Extract the sales of the United States
+2.  Display the total revenue
+3.  Extract the sales of Germany
+4.  Extract the sales of Bikes in UK
+5.  Sort the values by Date
+6.  Find the top 3 sales of this data
+7.  Find the bottom 10 sales.
+8.  Find the number of sales in each country
+9.  Find the maximum sales in each country
+10. Find the average sales in each country

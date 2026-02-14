@@ -1,0 +1,10 @@
+1.  Find the total Salary
+2.  Find the average salary given in the company
+3.  Print the maximum Salary
+4.  Print the minimum Salary
+5.  Find the average age of employees
+6.  Find the minimum age of employees
+7.  Find the maximum age of employees
+8.  Print the variance  and standard deviation of Age
+9.  Find the quartiles of Salary
+10. Find the count of male and female employees
